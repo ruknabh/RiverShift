@@ -1,0 +1,49 @@
+{
+  "reach": "guwahati",
+  "year_a": 2018,
+  "year_b": 2021,
+  "water_extent_year_a_km2": 75.51,
+  "water_extent_year_b_km2": 83.22,
+  "erosion_area_km2": 16.37,
+  "accretion_area_km2": 8.66,
+  "net_water_gain_km2": 7.71,
+  "avg_displacement_m": 41.5,
+  "max_displacement_m": 182.3,
+  "top_hotspots": [
+    {
+      "transect_id": 48,
+      "bank_side": "North Bank",
+      "max_erosion_m": 182.3,
+      "lat": 26.23779,
+      "lon": 91.8037
+    },
+    {
+      "transect_id": 45,
+      "bank_side": "North Bank",
+      "max_erosion_m": 175.7,
+      "lat": 26.24238,
+      "lon": 91.7871
+    },
+    {
+      "transect_id": 49,
+      "bank_side": "North Bank",
+      "max_erosion_m": 98.1,
+      "lat": 26.23656,
+      "lon": 91.80923
+    },
+    {
+      "transect_id": 50,
+      "bank_side": "North Bank",
+      "max_erosion_m": 96.1,
+      "lat": 26.23635,
+      "lon": 91.81475
+    },
+    {
+      "transect_id": 42,
+      "bank_side": "South Bank",
+      "max_erosion_m": 65.0,
+      "lat": 26.19872,
+      "lon": 91.771
+    }
+  ]
+}

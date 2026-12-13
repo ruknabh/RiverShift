@@ -1,0 +1,12 @@
+{
+"type": "FeatureCollection",
+"name": "erosion_hotspots",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "transect_id": 47, "bank_side": "South Bank", "max_erosion_m": 1933.1, "avg_shift_m": 966.6, "lon": 90.67137, "lat": 26.10359 }, "geometry": { "type": "Point", "coordinates": [ 90.671365751122337, 26.103587205598739 ] } },
+{ "type": "Feature", "properties": { "transect_id": 4, "bank_side": "South Bank", "max_erosion_m": 556.0, "avg_shift_m": 280.8, "lon": 90.4325, "lat": 26.15681 }, "geometry": { "type": "Point", "coordinates": [ 90.432503646102049, 26.1568079229462 ] } },
+{ "type": "Feature", "properties": { "transect_id": 1, "bank_side": "North Bank", "max_erosion_m": 384.3, "avg_shift_m": 230.9, "lon": 90.41417, "lat": 26.23591 }, "geometry": { "type": "Point", "coordinates": [ 90.41416594127594, 26.235913607121496 ] } },
+{ "type": "Feature", "properties": { "transect_id": 6, "bank_side": "South Bank", "max_erosion_m": 332.4, "avg_shift_m": 166.2, "lon": 90.44354, "lat": 26.15771 }, "geometry": { "type": "Point", "coordinates": [ 90.443544173491929, 26.157707975673475 ] } },
+{ "type": "Feature", "properties": { "transect_id": 5, "bank_side": "South Bank", "max_erosion_m": 310.0, "avg_shift_m": 181.6, "lon": 90.43802, "lat": 26.15725 }, "geometry": { "type": "Point", "coordinates": [ 90.438023996471088, 26.157252680438781 ] } }
+]
+}

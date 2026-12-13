@@ -1,0 +1,34 @@
+{
+  "best_epoch": 20,
+  "best_val_miou": 85.93,
+  "unet_test_metrics": {
+    "mIoU": 88.73,
+    "mDice": 93.87,
+    "per_class": {
+      "Water": {
+        "IoU": 89.3,
+        "Dice": 94.35,
+        "Precision": 93.25,
+        "Recall": 95.47
+      },
+      "Sediment": {
+        "IoU": 79.71,
+        "Dice": 88.71,
+        "Precision": 90.26,
+        "Recall": 87.21
+      },
+      "Land": {
+        "IoU": 97.17,
+        "Dice": 98.56,
+        "Precision": 98.75,
+        "Recall": 98.38
+      }
+    }
+  },
+  "ndwi_baseline_test_metrics": {
+    "Water_IoU": 72.25,
+    "Water_Dice": 83.89,
+    "Water_Precision": 99.05,
+    "Water_Recall": 72.75
+  }
+}

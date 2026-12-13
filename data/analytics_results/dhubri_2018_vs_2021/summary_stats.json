@@ -1,0 +1,49 @@
+{
+  "reach": "dhubri",
+  "year_a": 2018,
+  "year_b": 2021,
+  "water_extent_year_a_km2": 161.39,
+  "water_extent_year_b_km2": 170.19,
+  "erosion_area_km2": 59.9,
+  "accretion_area_km2": 51.1,
+  "net_water_gain_km2": 8.8,
+  "avg_displacement_m": 372.5,
+  "max_displacement_m": 2461.9,
+  "top_hotspots": [
+    {
+      "transect_id": 32,
+      "bank_side": "North Bank",
+      "max_erosion_m": 2461.9,
+      "lat": 26.08146,
+      "lon": 90.0103
+    },
+    {
+      "transect_id": 1,
+      "bank_side": "South Bank",
+      "max_erosion_m": 2376.7,
+      "lat": 25.92251,
+      "lon": 89.84101
+    },
+    {
+      "transect_id": 26,
+      "bank_side": "South Bank",
+      "max_erosion_m": 2255.8,
+      "lat": 25.92251,
+      "lon": 89.98078
+    },
+    {
+      "transect_id": 9,
+      "bank_side": "South Bank",
+      "max_erosion_m": 2238.0,
+      "lat": 25.93325,
+      "lon": 89.88545
+    },
+    {
+      "transect_id": 40,
+      "bank_side": "North Bank",
+      "max_erosion_m": 1955.0,
+      "lat": 26.12717,
+      "lon": 90.05394
+    }
+  ]
+}

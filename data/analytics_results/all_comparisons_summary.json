@@ -1,0 +1,737 @@
+[
+  {
+    "reach": "dhubri",
+    "year_a": 2018,
+    "year_b": 2021,
+    "water_extent_year_a_km2": 161.39,
+    "water_extent_year_b_km2": 170.19,
+    "erosion_area_km2": 59.9,
+    "accretion_area_km2": 51.1,
+    "net_water_gain_km2": 8.8,
+    "avg_displacement_m": 372.5,
+    "max_displacement_m": 2461.9,
+    "top_hotspots": [
+      {
+        "transect_id": 32,
+        "bank_side": "North Bank",
+        "max_erosion_m": 2461.9,
+        "lat": 26.08146,
+        "lon": 90.0103
+      },
+      {
+        "transect_id": 1,
+        "bank_side": "South Bank",
+        "max_erosion_m": 2376.7,
+        "lat": 25.92251,
+        "lon": 89.84101
+      },
+      {
+        "transect_id": 26,
+        "bank_side": "South Bank",
+        "max_erosion_m": 2255.8,
+        "lat": 25.92251,
+        "lon": 89.98078
+      },
+      {
+        "transect_id": 9,
+        "bank_side": "South Bank",
+        "max_erosion_m": 2238.0,
+        "lat": 25.93325,
+        "lon": 89.88545
+      },
+      {
+        "transect_id": 40,
+        "bank_side": "North Bank",
+        "max_erosion_m": 1955.0,
+        "lat": 26.12717,
+        "lon": 90.05394
+      }
+    ]
+  },
+  {
+    "reach": "dhubri",
+    "year_a": 2021,
+    "year_b": 2023,
+    "water_extent_year_a_km2": 170.19,
+    "water_extent_year_b_km2": 162.08,
+    "erosion_area_km2": 36.15,
+    "accretion_area_km2": 44.26,
+    "net_water_gain_km2": -8.11,
+    "avg_displacement_m": 421.7,
+    "max_displacement_m": 2161.9,
+    "top_hotspots": [
+      {
+        "transect_id": 29,
+        "bank_side": "North Bank",
+        "max_erosion_m": 2161.9,
+        "lat": 26.15131,
+        "lon": 89.99184
+      },
+      {
+        "transect_id": 50,
+        "bank_side": "South Bank",
+        "max_erosion_m": 1144.5,
+        "lat": 25.97412,
+        "lon": 90.11372
+      },
+      {
+        "transect_id": 45,
+        "bank_side": "South Bank",
+        "max_erosion_m": 861.3,
+        "lat": 25.96265,
+        "lon": 90.08606
+      },
+      {
+        "transect_id": 49,
+        "bank_side": "South Bank",
+        "max_erosion_m": 833.3,
+        "lat": 25.97356,
+        "lon": 90.10815
+      },
+      {
+        "transect_id": 33,
+        "bank_side": "South Bank",
+        "max_erosion_m": 716.1,
+        "lat": 25.92372,
+        "lon": 90.01999
+      }
+    ]
+  },
+  {
+    "reach": "dhubri",
+    "year_a": 2023,
+    "year_b": 2025,
+    "water_extent_year_a_km2": 162.08,
+    "water_extent_year_b_km2": 153.72,
+    "erosion_area_km2": 34.23,
+    "accretion_area_km2": 42.59,
+    "net_water_gain_km2": -8.36,
+    "avg_displacement_m": 345.4,
+    "max_displacement_m": 1561.2,
+    "top_hotspots": [
+      {
+        "transect_id": 32,
+        "bank_side": "North Bank",
+        "max_erosion_m": 1561.2,
+        "lat": 26.07331,
+        "lon": 90.01062
+      },
+      {
+        "transect_id": 1,
+        "bank_side": "North Bank",
+        "max_erosion_m": 1459.5,
+        "lat": 26.04799,
+        "lon": 89.83793
+      },
+      {
+        "transect_id": 25,
+        "bank_side": "South Bank",
+        "max_erosion_m": 1445.5,
+        "lat": 25.92248,
+        "lon": 89.97534
+      },
+      {
+        "transect_id": 45,
+        "bank_side": "South Bank",
+        "max_erosion_m": 1283.4,
+        "lat": 25.95108,
+        "lon": 90.08635
+      },
+      {
+        "transect_id": 30,
+        "bank_side": "South Bank",
+        "max_erosion_m": 651.9,
+        "lat": 25.92253,
+        "lon": 90.00327
+      }
+    ]
+  },
+  {
+    "reach": "dhubri",
+    "year_a": 2021,
+    "year_b": 2025,
+    "water_extent_year_a_km2": 170.19,
+    "water_extent_year_b_km2": 153.72,
+    "erosion_area_km2": 42.13,
+    "accretion_area_km2": 58.59,
+    "net_water_gain_km2": -16.46,
+    "avg_displacement_m": 599.4,
+    "max_displacement_m": 2144.7,
+    "top_hotspots": [
+      {
+        "transect_id": 45,
+        "bank_side": "South Bank",
+        "max_erosion_m": 2144.7,
+        "lat": 25.95108,
+        "lon": 90.08635
+      },
+      {
+        "transect_id": 25,
+        "bank_side": "South Bank",
+        "max_erosion_m": 1437.5,
+        "lat": 25.92248,
+        "lon": 89.97534
+      },
+      {
+        "transect_id": 34,
+        "bank_side": "South Bank",
+        "max_erosion_m": 969.1,
+        "lat": 25.92254,
+        "lon": 90.02561
+      },
+      {
+        "transect_id": 33,
+        "bank_side": "South Bank",
+        "max_erosion_m": 851.3,
+        "lat": 25.9225,
+        "lon": 90.02002
+      },
+      {
+        "transect_id": 48,
+        "bank_side": "South Bank",
+        "max_erosion_m": 660.0,
+        "lat": 25.97287,
+        "lon": 90.10258
+      }
+    ]
+  },
+  {
+    "reach": "dhubri",
+    "year_a": 2018,
+    "year_b": 2025,
+    "water_extent_year_a_km2": 161.39,
+    "water_extent_year_b_km2": 153.72,
+    "erosion_area_km2": 62.44,
+    "accretion_area_km2": 70.1,
+    "net_water_gain_km2": -7.66,
+    "avg_displacement_m": 586.8,
+    "max_displacement_m": 2376.7,
+    "top_hotspots": [
+      {
+        "transect_id": 1,
+        "bank_side": "South Bank",
+        "max_erosion_m": 2376.7,
+        "lat": 25.92251,
+        "lon": 89.84101
+      },
+      {
+        "transect_id": 26,
+        "bank_side": "South Bank",
+        "max_erosion_m": 2257.1,
+        "lat": 25.92249,
+        "lon": 89.98078
+      },
+      {
+        "transect_id": 40,
+        "bank_side": "North Bank",
+        "max_erosion_m": 1947.8,
+        "lat": 26.12711,
+        "lon": 90.05395
+      },
+      {
+        "transect_id": 47,
+        "bank_side": "South Bank",
+        "max_erosion_m": 1916.2,
+        "lat": 25.95981,
+        "lon": 90.09728
+      },
+      {
+        "transect_id": 45,
+        "bank_side": "South Bank",
+        "max_erosion_m": 1832.4,
+        "lat": 25.95111,
+        "lon": 90.08631
+      }
+    ]
+  },
+  {
+    "reach": "goalpara",
+    "year_a": 2018,
+    "year_b": 2021,
+    "water_extent_year_a_km2": 156.71,
+    "water_extent_year_b_km2": 167.29,
+    "erosion_area_km2": 54.29,
+    "accretion_area_km2": 43.71,
+    "net_water_gain_km2": 10.58,
+    "avg_displacement_m": 257.0,
+    "max_displacement_m": 1003.4,
+    "top_hotspots": [
+      {
+        "transect_id": 16,
+        "bank_side": "North Bank",
+        "max_erosion_m": 1003.4,
+        "lat": 26.31874,
+        "lon": 90.49529
+      },
+      {
+        "transect_id": 8,
+        "bank_side": "South Bank",
+        "max_erosion_m": 927.8,
+        "lat": 26.16494,
+        "lon": 90.4543
+      },
+      {
+        "transect_id": 9,
+        "bank_side": "South Bank",
+        "max_erosion_m": 807.5,
+        "lat": 26.16683,
+        "lon": 90.4598
+      },
+      {
+        "transect_id": 41,
+        "bank_side": "South Bank",
+        "max_erosion_m": 655.2,
+        "lat": 26.16574,
+        "lon": 90.63698
+      },
+      {
+        "transect_id": 50,
+        "bank_side": "South Bank",
+        "max_erosion_m": 583.4,
+        "lat": 26.13503,
+        "lon": 90.68742
+      }
+    ]
+  },
+  {
+    "reach": "goalpara",
+    "year_a": 2021,
+    "year_b": 2023,
+    "water_extent_year_a_km2": 167.29,
+    "water_extent_year_b_km2": 173.66,
+    "erosion_area_km2": 44.05,
+    "accretion_area_km2": 37.68,
+    "net_water_gain_km2": 6.37,
+    "avg_displacement_m": 547.8,
+    "max_displacement_m": 479.0,
+    "top_hotspots": [
+      {
+        "transect_id": 1,
+        "bank_side": "South Bank",
+        "max_erosion_m": 479.0,
+        "lat": 26.16047,
+        "lon": 90.41565
+      },
+      {
+        "transect_id": 42,
+        "bank_side": "North Bank",
+        "max_erosion_m": 462.1,
+        "lat": 26.23802,
+        "lon": 90.64106
+      },
+      {
+        "transect_id": 2,
+        "bank_side": "South Bank",
+        "max_erosion_m": 340.2,
+        "lat": 26.16005,
+        "lon": 90.42119
+      },
+      {
+        "transect_id": 22,
+        "bank_side": "South Bank",
+        "max_erosion_m": 339.6,
+        "lat": 26.19152,
+        "lon": 90.53125
+      },
+      {
+        "transect_id": 8,
+        "bank_side": "South Bank",
+        "max_erosion_m": 276.4,
+        "lat": 26.16244,
+        "lon": 90.45436
+      }
+    ]
+  },
+  {
+    "reach": "goalpara",
+    "year_a": 2023,
+    "year_b": 2025,
+    "water_extent_year_a_km2": 173.66,
+    "water_extent_year_b_km2": 163.69,
+    "erosion_area_km2": 34.55,
+    "accretion_area_km2": 44.52,
+    "net_water_gain_km2": -9.97,
+    "avg_displacement_m": 75.2,
+    "max_displacement_m": 1933.1,
+    "top_hotspots": [
+      {
+        "transect_id": 47,
+        "bank_side": "South Bank",
+        "max_erosion_m": 1933.1,
+        "lat": 26.10359,
+        "lon": 90.67137
+      },
+      {
+        "transect_id": 4,
+        "bank_side": "South Bank",
+        "max_erosion_m": 556.0,
+        "lat": 26.15681,
+        "lon": 90.4325
+      },
+      {
+        "transect_id": 1,
+        "bank_side": "North Bank",
+        "max_erosion_m": 384.3,
+        "lat": 26.23591,
+        "lon": 90.41417
+      },
+      {
+        "transect_id": 6,
+        "bank_side": "South Bank",
+        "max_erosion_m": 332.4,
+        "lat": 26.15771,
+        "lon": 90.44354
+      },
+      {
+        "transect_id": 5,
+        "bank_side": "South Bank",
+        "max_erosion_m": 310.0,
+        "lat": 26.15725,
+        "lon": 90.43802
+      }
+    ]
+  },
+  {
+    "reach": "goalpara",
+    "year_a": 2021,
+    "year_b": 2025,
+    "water_extent_year_a_km2": 167.29,
+    "water_extent_year_b_km2": 163.69,
+    "erosion_area_km2": 47.76,
+    "accretion_area_km2": 51.35,
+    "net_water_gain_km2": -3.59,
+    "avg_displacement_m": 390.4,
+    "max_displacement_m": 566.3,
+    "top_hotspots": [
+      {
+        "transect_id": 1,
+        "bank_side": "South Bank",
+        "max_erosion_m": 566.3,
+        "lat": 26.15968,
+        "lon": 90.41567
+      },
+      {
+        "transect_id": 6,
+        "bank_side": "South Bank",
+        "max_erosion_m": 513.3,
+        "lat": 26.15766,
+        "lon": 90.44339
+      },
+      {
+        "transect_id": 10,
+        "bank_side": "South Bank",
+        "max_erosion_m": 395.1,
+        "lat": 26.16836,
+        "lon": 90.4653
+      },
+      {
+        "transect_id": 2,
+        "bank_side": "South Bank",
+        "max_erosion_m": 383.3,
+        "lat": 26.15966,
+        "lon": 90.4212
+      },
+      {
+        "transect_id": 8,
+        "bank_side": "South Bank",
+        "max_erosion_m": 358.3,
+        "lat": 26.1617,
+        "lon": 90.45437
+      }
+    ]
+  },
+  {
+    "reach": "goalpara",
+    "year_a": 2018,
+    "year_b": 2025,
+    "water_extent_year_a_km2": 156.71,
+    "water_extent_year_b_km2": 163.69,
+    "erosion_area_km2": 60.16,
+    "accretion_area_km2": 53.17,
+    "net_water_gain_km2": 6.99,
+    "avg_displacement_m": 326.4,
+    "max_displacement_m": 1286.1,
+    "top_hotspots": [
+      {
+        "transect_id": 8,
+        "bank_side": "South Bank",
+        "max_erosion_m": 1286.1,
+        "lat": 26.1617,
+        "lon": 90.45437
+      },
+      {
+        "transect_id": 9,
+        "bank_side": "South Bank",
+        "max_erosion_m": 1018.9,
+        "lat": 26.16492,
+        "lon": 90.45984
+      },
+      {
+        "transect_id": 7,
+        "bank_side": "South Bank",
+        "max_erosion_m": 837.9,
+        "lat": 26.15936,
+        "lon": 90.44889
+      },
+      {
+        "transect_id": 10,
+        "bank_side": "South Bank",
+        "max_erosion_m": 827.2,
+        "lat": 26.16836,
+        "lon": 90.4653
+      },
+      {
+        "transect_id": 6,
+        "bank_side": "South Bank",
+        "max_erosion_m": 694.8,
+        "lat": 26.15766,
+        "lon": 90.44339
+      }
+    ]
+  },
+  {
+    "reach": "guwahati",
+    "year_a": 2018,
+    "year_b": 2021,
+    "water_extent_year_a_km2": 75.51,
+    "water_extent_year_b_km2": 83.22,
+    "erosion_area_km2": 16.37,
+    "accretion_area_km2": 8.66,
+    "net_water_gain_km2": 7.71,
+    "avg_displacement_m": 41.5,
+    "max_displacement_m": 182.3,
+    "top_hotspots": [
+      {
+        "transect_id": 48,
+        "bank_side": "North Bank",
+        "max_erosion_m": 182.3,
+        "lat": 26.23779,
+        "lon": 91.8037
+      },
+      {
+        "transect_id": 45,
+        "bank_side": "North Bank",
+        "max_erosion_m": 175.7,
+        "lat": 26.24238,
+        "lon": 91.7871
+      },
+      {
+        "transect_id": 49,
+        "bank_side": "North Bank",
+        "max_erosion_m": 98.1,
+        "lat": 26.23656,
+        "lon": 91.80923
+      },
+      {
+        "transect_id": 50,
+        "bank_side": "North Bank",
+        "max_erosion_m": 96.1,
+        "lat": 26.23635,
+        "lon": 91.81475
+      },
+      {
+        "transect_id": 42,
+        "bank_side": "South Bank",
+        "max_erosion_m": 65.0,
+        "lat": 26.19872,
+        "lon": 91.771
+      }
+    ]
+  },
+  {
+    "reach": "guwahati",
+    "year_a": 2021,
+    "year_b": 2023,
+    "water_extent_year_a_km2": 83.22,
+    "water_extent_year_b_km2": 82.64,
+    "erosion_area_km2": 12.79,
+    "accretion_area_km2": 13.37,
+    "net_water_gain_km2": -0.58,
+    "avg_displacement_m": 50.9,
+    "max_displacement_m": 291.2,
+    "top_hotspots": [
+      {
+        "transect_id": 4,
+        "bank_side": "South Bank",
+        "max_erosion_m": 291.2,
+        "lat": 26.13766,
+        "lon": 91.56213
+      },
+      {
+        "transect_id": 49,
+        "bank_side": "South Bank",
+        "max_erosion_m": 258.1,
+        "lat": 26.21589,
+        "lon": 91.80944
+      },
+      {
+        "transect_id": 5,
+        "bank_side": "South Bank",
+        "max_erosion_m": 248.9,
+        "lat": 26.13923,
+        "lon": 91.56763
+      },
+      {
+        "transect_id": 45,
+        "bank_side": "North Bank",
+        "max_erosion_m": 248.3,
+        "lat": 26.24463,
+        "lon": 91.78707
+      },
+      {
+        "transect_id": 48,
+        "bank_side": "South Bank",
+        "max_erosion_m": 152.3,
+        "lat": 26.21483,
+        "lon": 91.80393
+      }
+    ]
+  },
+  {
+    "reach": "guwahati",
+    "year_a": 2023,
+    "year_b": 2025,
+    "water_extent_year_a_km2": 82.64,
+    "water_extent_year_b_km2": 87.21,
+    "erosion_area_km2": 15.62,
+    "accretion_area_km2": 11.04,
+    "net_water_gain_km2": 4.58,
+    "avg_displacement_m": 38.5,
+    "max_displacement_m": 712.8,
+    "top_hotspots": [
+      {
+        "transect_id": 47,
+        "bank_side": "South Bank",
+        "max_erosion_m": 712.8,
+        "lat": 26.20631,
+        "lon": 91.7985
+      },
+      {
+        "transect_id": 41,
+        "bank_side": "North Bank",
+        "max_erosion_m": 461.4,
+        "lat": 26.23813,
+        "lon": 91.76507
+      },
+      {
+        "transect_id": 18,
+        "bank_side": "North Bank",
+        "max_erosion_m": 181.0,
+        "lat": 26.19477,
+        "lon": 91.63866
+      },
+      {
+        "transect_id": 42,
+        "bank_side": "North Bank",
+        "max_erosion_m": 129.3,
+        "lat": 26.23902,
+        "lon": 91.77058
+      },
+      {
+        "transect_id": 43,
+        "bank_side": "North Bank",
+        "max_erosion_m": 112.5,
+        "lat": 26.24264,
+        "lon": 91.77606
+      }
+    ]
+  },
+  {
+    "reach": "guwahati",
+    "year_a": 2021,
+    "year_b": 2025,
+    "water_extent_year_a_km2": 83.22,
+    "water_extent_year_b_km2": 87.21,
+    "erosion_area_km2": 16.5,
+    "accretion_area_km2": 12.51,
+    "net_water_gain_km2": 3.99,
+    "avg_displacement_m": 50.9,
+    "max_displacement_m": 274.7,
+    "top_hotspots": [
+      {
+        "transect_id": 4,
+        "bank_side": "South Bank",
+        "max_erosion_m": 274.7,
+        "lat": 26.13781,
+        "lon": 91.56213
+      },
+      {
+        "transect_id": 45,
+        "bank_side": "North Bank",
+        "max_erosion_m": 255.0,
+        "lat": 26.24469,
+        "lon": 91.78707
+      },
+      {
+        "transect_id": 49,
+        "bank_side": "South Bank",
+        "max_erosion_m": 247.6,
+        "lat": 26.21598,
+        "lon": 91.80944
+      },
+      {
+        "transect_id": 5,
+        "bank_side": "South Bank",
+        "max_erosion_m": 241.2,
+        "lat": 26.1393,
+        "lon": 91.56763
+      },
+      {
+        "transect_id": 46,
+        "bank_side": "North Bank",
+        "max_erosion_m": 212.9,
+        "lat": 26.24328,
+        "lon": 91.7926
+      }
+    ]
+  },
+  {
+    "reach": "guwahati",
+    "year_a": 2018,
+    "year_b": 2025,
+    "water_extent_year_a_km2": 75.51,
+    "water_extent_year_b_km2": 87.21,
+    "erosion_area_km2": 23.48,
+    "accretion_area_km2": 11.78,
+    "net_water_gain_km2": 11.7,
+    "avg_displacement_m": 73.3,
+    "max_displacement_m": 430.7,
+    "top_hotspots": [
+      {
+        "transect_id": 45,
+        "bank_side": "North Bank",
+        "max_erosion_m": 430.7,
+        "lat": 26.24469,
+        "lon": 91.78707
+      },
+      {
+        "transect_id": 48,
+        "bank_side": "South Bank",
+        "max_erosion_m": 254.5,
+        "lat": 26.21442,
+        "lon": 91.80394
+      },
+      {
+        "transect_id": 49,
+        "bank_side": "South Bank",
+        "max_erosion_m": 247.5,
+        "lat": 26.21598,
+        "lon": 91.80944
+      },
+      {
+        "transect_id": 46,
+        "bank_side": "North Bank",
+        "max_erosion_m": 228.2,
+        "lat": 26.24328,
+        "lon": 91.7926
+      },
+      {
+        "transect_id": 5,
+        "bank_side": "South Bank",
+        "max_erosion_m": 224.0,
+        "lat": 26.1393,
+        "lon": 91.56763
+      }
+    ]
+  }
+]

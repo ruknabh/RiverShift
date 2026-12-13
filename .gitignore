@@ -1,0 +1,45 @@
+﻿# ==============================================================================
+# RIVERSHIFT .GITIGNORE â€” EXCLUDES LARGE SATELLITE RASTERS & BUILD ARTIFACTS
+# ==============================================================================
+
+# 1. Python & Conda
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# 2. Large Geospatial Rasters & Training Patches (Shared via Google Drive)
+data/raw_sentinel/*.tif
+data/reference_masks/*.tif
+data/clean_masks/*.tif
+data/unet_predictions/*.tif
+data/processed_patches/train/
+data/processed_patches/val/
+data/processed_patches/test/
+*.zip
+
+# Keep lightweight GeoJSONs, JSON stats, CSVs, and PNG previews tracked in Git!
+!data/aoi_boundaries/*.geojson
+!data/processed_patches/*.json
+!data/processed_patches/*.csv
+!data/processed_patches/*.png
+!data/audit_previews/*
+!data/analytics_results/**
+
+# 3. Node.js & React Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# 4. OS & IDE Metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+setup_repo_files.ps1

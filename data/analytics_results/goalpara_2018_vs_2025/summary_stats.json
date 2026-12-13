@@ -1,0 +1,49 @@
+{
+  "reach": "goalpara",
+  "year_a": 2018,
+  "year_b": 2025,
+  "water_extent_year_a_km2": 156.71,
+  "water_extent_year_b_km2": 163.69,
+  "erosion_area_km2": 60.16,
+  "accretion_area_km2": 53.17,
+  "net_water_gain_km2": 6.99,
+  "avg_displacement_m": 326.4,
+  "max_displacement_m": 1286.1,
+  "top_hotspots": [
+    {
+      "transect_id": 8,
+      "bank_side": "South Bank",
+      "max_erosion_m": 1286.1,
+      "lat": 26.1617,
+      "lon": 90.45437
+    },
+    {
+      "transect_id": 9,
+      "bank_side": "South Bank",
+      "max_erosion_m": 1018.9,
+      "lat": 26.16492,
+      "lon": 90.45984
+    },
+    {
+      "transect_id": 7,
+      "bank_side": "South Bank",
+      "max_erosion_m": 837.9,
+      "lat": 26.15936,
+      "lon": 90.44889
+    },
+    {
+      "transect_id": 10,
+      "bank_side": "South Bank",
+      "max_erosion_m": 827.2,
+      "lat": 26.16836,
+      "lon": 90.4653
+    },
+    {
+      "transect_id": 6,
+      "bank_side": "South Bank",
+      "max_erosion_m": 694.8,
+      "lat": 26.15766,
+      "lon": 90.44339
+    }
+  ]
+}
