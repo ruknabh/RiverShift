@@ -1,0 +1,174 @@
+
+.app-header {
+  height: var(--header-height);
+
+  position: sticky;
+  top: 0;
+  z-index: 50;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 30px;
+
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom: 1px solid var(--color-border);
+  backdrop-filter: blur(12px);
+}
+
+.header-left,
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-size: 12px;
+  color: #9aa5b4;
+}
+
+.breadcrumb span:first-child {
+  color: #35465f;
+  font-weight: 700;
+}
+
+.breadcrumb strong {
+  color: #596a80;
+  font-weight: 600;
+}
+
+.breadcrumb-separator {
+  color: #c1c8d2;
+}
+
+.header-icon-button {
+  width: 35px;
+  height: 35px;
+
+  display: grid;
+  place-items: center;
+
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+
+  background: #ffffff;
+  color: #66768b;
+}
+
+.header-icon-button:hover {
+  background: #f5f8fc;
+  color: var(--color-primary);
+}
+
+/* API status */
+
+.api-status {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  padding: 7px 11px;
+
+  border-radius: 20px;
+
+  background: #f1f4f8;
+  color: #758196;
+
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.api-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #aab4c1;
+}
+
+.api-status.online {
+  background: #eaf8f1;
+  color: #21865e;
+}
+
+.api-status.online .api-status-dot {
+  background: #25b982;
+}
+
+.api-status.offline {
+  background: #fff0ef;
+  color: #bd4949;
+}
+
+.api-status.offline .api-status-dot {
+  background: #e25d5d;
+}
+
+/* Export button */
+
+.export-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  height: 36px;
+  padding: 0 12px;
+
+  border: 1px solid var(--color-border);
+  border-radius: 9px;
+
+  background: #ffffff;
+  color: #53647c;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.export-button:hover {
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.mobile-menu-button {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .app-header {
+    height: 60px;
+    padding: 0 15px;
+  }
+
+  .mobile-menu-button {
+    display: grid;
+  }
+
+  .header-right {
+    gap: 7px;
+  }
+
+  .api-status {
+    font-size: 0;
+    padding: 9px;
+  }
+
+  .api-status-dot {
+    width: 7px;
+    height: 7px;
+  }
+
+  .export-button span {
+    display: none;
+  }
+
+  .export-button {
+    width: 35px;
+    justify-content: center;
+    padding: 0;
+  }
+}
