@@ -1,0 +1,312 @@
+
+.hotspots-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding-bottom: 35px;
+}
+
+.hotspots-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.page-eyebrow {
+  color: #2878d0;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.hotspots-heading h2 {
+  margin: 7px 0;
+  color: #172b4d;
+  font-size: 25px;
+}
+
+.hotspots-heading p {
+  color: #8290a5;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.hotspot-period {
+  padding: 9px 14px;
+  background: #edf4fc;
+  border-radius: 20px;
+  color: #2878d0;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.hotspot-filters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e8edf3;
+  border-radius: 15px;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filter-group label {
+  color: #718096;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.filter-group select {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #e1e7ef;
+  border-radius: 9px;
+  background: #fff;
+  color: #263c59;
+  font-size: 12px;
+  outline: none;
+}
+
+.filter-group select:focus {
+  border-color: #2878d0;
+}
+
+.hotspot-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.hotspot-stat-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e8edf3;
+  border-radius: 15px;
+}
+
+.hotspot-stat-card > span {
+  color: #8290a5;
+  font-size: 12px;
+}
+
+.hotspot-stat-card strong {
+  margin: 12px 0 5px;
+  color: #1c3555;
+  font-size: 25px;
+}
+
+.hotspot-stat-card small {
+  color: #98a3b3;
+  font-size: 11px;
+}
+
+.hotspot-table-card {
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e8edf3;
+  border-radius: 15px;
+}
+
+.hotspot-table-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+}
+
+.hotspot-table-heading h3 {
+  margin: 0;
+  color: #203653;
+  font-size: 16px;
+}
+
+.hotspot-table-heading p {
+  margin: 6px 0 0;
+  color: #8290a5;
+  font-size: 12px;
+}
+
+.hotspot-table-heading > span {
+  color: #8290a5;
+  font-size: 11px;
+}
+
+.hotspot-table-scroll {
+  overflow-x: auto;
+}
+
+.hotspot-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.hotspot-table th {
+  padding: 14px 18px;
+  background: #f7f9fc;
+  color: #718096;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.hotspot-table td {
+  padding: 16px 18px;
+  border-bottom: 1px solid #edf0f4;
+  color: #53647c;
+  font-size: 12px;
+}
+
+.hotspot-rank {
+  color: #2878d0;
+  font-weight: 700;
+}
+
+.hotspot-table td strong {
+  color: #263c59;
+}
+
+.bank-side-label {
+  padding: 5px 9px;
+  background: #f0f4fa;
+  border-radius: 20px;
+  color: #52647d;
+  font-size: 11px;
+}
+
+.erosion-value {
+  color: #d45e51 !important;
+  font-weight: 700;
+}
+
+.hotspot-message,
+.hotspot-error,
+.hotspot-empty {
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 13px;
+}
+
+.hotspot-message {
+  background: #f1f6fc;
+  color: #52647d;
+}
+
+.hotspot-error {
+  background: #fff1ef;
+  color: #b5473b;
+}
+
+.hotspot-empty {
+  color: #8290a5;
+}
+
+@media (max-width: 750px) {
+  .hotspot-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .hotspot-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hotspots-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+
+/* Geographic hotspot map card */
+.hotspot-map-wrapper {
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e8edf3;
+  border-radius: 15px;
+}
+
+.hotspot-map-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+}
+
+.hotspot-map-heading h3 {
+  margin: 0;
+  color: #203653;
+  font-size: 16px;
+}
+
+.hotspot-map-heading p {
+  margin: 6px 0 0;
+  color: #8290a5;
+  font-size: 12px;
+}
+
+.hotspot-map-heading > span {
+  color: #8290a5;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.hotspot-map-container {
+  position: relative;
+  height: 420px;
+  background: #edf2f7;
+}
+
+.hotspot-leaflet-map {
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.hotspot-map-empty {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.88);
+  color: #718096;
+  font-size: 13px;
+}
+
+.hotspot-popup {
+  min-width: 180px;
+  color: #263c59;
+  font-size: 12px;
+}
+
+.hotspot-popup strong {
+  font-size: 13px;
+}
+
+.hotspot-popup p {
+  margin: 7px 0;
+}
+
+@media (max-width: 600px) {
+  .hotspot-map-container {
+    height: 320px;
+  }
+
+  .hotspot-map-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+

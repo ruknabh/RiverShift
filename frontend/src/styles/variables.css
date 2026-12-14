@@ -1,0 +1,38 @@
+
+:root {
+  /* Primary brand colors */
+  --color-primary: #2563eb;
+  --color-primary-light: #eff6ff;
+  --color-primary-dark: #1d4ed8;
+
+  /* Semantic colors */
+  --color-erosion: #ef6262;
+  --color-accretion: #22b982;
+  --color-water: #3294ed;
+  --color-sediment: #edc34f;
+  --color-land: #26a36e;
+
+  /* Backgrounds */
+  --color-background: #f5f7fb;
+  --color-surface: #ffffff;
+  --color-surface-secondary: #f8fafc;
+
+  /* Typography */
+  --color-heading: #172943;
+  --color-text: #53647c;
+  --color-muted: #8995a7;
+
+  /* Borders and shadows */
+  --color-border: #e8edf4;
+  --shadow-card: 0 3px 12px rgba(29, 53, 87, 0.05);
+
+  /* Border radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  /* Spacing */
+  --sidebar-width: 236px;
+  --header-height: 68px;
+}

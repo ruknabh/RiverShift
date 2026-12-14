@@ -1,0 +1,258 @@
+.ai-model-page {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding-bottom: 35px;
+}
+
+.ai-model-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.page-eyebrow,
+.section-eyebrow {
+  color: #2878d0;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.ai-model-heading h2 {
+  margin: 7px 0;
+  color: #172b4d;
+  font-size: 25px;
+}
+
+.ai-model-heading p,
+.model-overview-card p,
+.section-title p {
+  color: #8290a5;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.model-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  background: #eef8f1;
+  border-radius: 20px;
+  color: #267344;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  background: #35a66a;
+  border-radius: 50%;
+}
+
+.model-overview-card,
+.model-metric-card,
+.class-metrics-card,
+.comparison-card {
+  background: #fff;
+  border: 1px solid #e8edf3;
+  border-radius: 16px;
+}
+
+.model-overview-card {
+  padding: 24px;
+}
+
+.model-overview-card h3 {
+  margin: 8px 0;
+  color: #172b4d;
+  font-size: 19px;
+}
+
+.model-overview-card p {
+  max-width: 650px;
+}
+
+.model-spec-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.model-spec-grid div {
+  padding: 15px;
+  background: #f6f8fb;
+  border-radius: 10px;
+}
+
+.model-spec-grid span,
+.model-spec-grid strong {
+  display: block;
+}
+
+.model-spec-grid span {
+  color: #8290a5;
+  font-size: 11px;
+}
+
+.model-spec-grid strong {
+  margin-top: 7px;
+  color: #203653;
+  font-size: 14px;
+}
+
+.model-class-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.model-class-list span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #53647c;
+  font-size: 12px;
+}
+
+.class-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+}
+
+.water-dot {
+  background: #2878d0;
+}
+
+.sediment-dot {
+  background: #e4a34a;
+}
+
+.land-dot {
+  background: #36a477;
+}
+
+.model-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.section-title h3 {
+  margin: 0;
+  color: #203653;
+  font-size: 16px;
+}
+
+.section-title p {
+  margin: 5px 0 0;
+  font-size: 12px;
+}
+
+.section-title > span {
+  color: #8290a5;
+  font-size: 11px;
+}
+
+.model-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.model-metric-card {
+  padding: 20px;
+}
+
+.model-metric-label {
+  margin: 0;
+  color: #8290a5;
+  font-size: 12px;
+}
+
+.model-metric-card h3 {
+  margin: 12px 0 5px;
+  color: #1c3555;
+  font-size: 27px;
+}
+
+.model-metric-description {
+  margin: 0;
+  color: #98a3b3;
+  font-size: 11px;
+}
+
+.class-metrics-card,
+.comparison-card {
+  overflow-x: auto;
+}
+
+.class-metrics-header,
+.class-metrics-row,
+.comparison-header,
+.comparison-row {
+  display: grid;
+  align-items: center;
+  min-width: 520px;
+  grid-template-columns: 1.3fr repeat(4, 1fr);
+  gap: 10px;
+  padding: 16px 20px;
+  border-bottom: 1px solid #edf0f4;
+  font-size: 12px;
+}
+
+.class-metrics-header,
+.comparison-header {
+  background: #f7f9fc;
+  color: #718096;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.class-metrics-row strong,
+.comparison-row strong {
+  color: #263c59;
+}
+
+.class-metrics-row span,
+.comparison-row span {
+  color: #52647d;
+}
+
+.comparison-header,
+.comparison-row {
+  grid-template-columns: 1.5fr 1fr 1fr;
+}
+
+.model-footnote {
+  color: #8a97a9;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+@media (max-width: 750px) {
+  .model-spec-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .model-metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-model-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
