@@ -57,13 +57,13 @@ function Header({
           <RefreshCw size={17} />
         </button>
 
-        <button
+        {/* <button
           className="export-button"
           onClick={onExport}
         >
           <Download size={15} />
           <span>Export Report</span>
-        </button>
+        </button> */}
 
       </div>
     </header>
